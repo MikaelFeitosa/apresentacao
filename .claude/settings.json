@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \".venv/Scripts/python.exe\" scripts/ask_question.py --question \"Only about the Surface EMG Signal Amplification and Filtering paper \\(not the Adrian Bronk paper\\): describe the amplifier and filter circuit design, cutoff frequencies of the high-pass and low-pass filters used, 2nd order versus 4th order filters, noise sources addressed \\(motion artifact, power line interference, high frequency noise\\), and the prosthetic hand / rehabilitation application context. Give exact numeric values from the paper.\" --notebook-id \"emg---historico-e-amplificacao\")",
+      "Edit(~/.claude/skills/notebooklm/**)"
+    ]
+  }
+}
